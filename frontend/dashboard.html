@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Blog Dashboard</h1>
+
+    <h3>Blog Title</h3>
+
+    <input
+        type="text"
+        id="title"
+        placeholder="Enter Blog Title">
+
+    <br><br>
+
+    <h3>Blog Content</h3>
+
+    <textarea
+        id="content"
+        placeholder="Enter Blog Content"
+        rows="6"
+        cols="50"></textarea>
+
+    <br><br>
+
+    <button onclick="createPost()">
+        Create Post
+    </button>
+
+    <hr>
+
+    <h2>All Blog Posts</h2>
+
+    <div id="posts"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
